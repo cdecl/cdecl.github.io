@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Llama-Cpp on cdeclog</title><link>https://cdecl.github.io/tags/llama-cpp/</link><description>Recent content in Llama-Cpp on cdeclog</description><generator>Hugo -- 0.170.0</generator><language>ko-kr</language><lastBuildDate>Tue, 14 Apr 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://cdecl.github.io/tags/llama-cpp/index.xml" rel="self" type="application/rss+xml"/><item><title>로컬 LLM 가속 엔진 비교: llama.cpp vs vLLM vs MLX</title><link>https://cdecl.github.io/devops/llm-inference-engines-comparison/</link><pubDate>Tue, 14 Apr 2026 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/devops/llm-inference-engines-comparison/</guid><description>&lt;p&gt;오픈소스 대형 언어 모델(LLM)이 가파르게 발전하면서, 모델을 로컬 환경이나 자체 서버에서 빠르고 효율적으로 서빙하기 위한 &amp;lsquo;추론(Inference) 가속 엔진&amp;rsquo;의 중요성이 커지고 있습니다. 각 도구들은 태생적인 개발 목적과 메인으로 타겟팅하는 하드웨어가 다르기 때문에 상황에 맞는 엔진을 선택하는 것이 필수적입니다.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Llama-Cpp on cdeclog</title><link>https://cdecl.github.io/tags/llama-cpp/</link><description>Recent content in Llama-Cpp on cdeclog</description><generator>Hugo -- 0.170.1</generator><language>ko-kr</language><lastBuildDate>Tue, 14 Apr 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://cdecl.github.io/tags/llama-cpp/index.xml" rel="self" type="application/rss+xml"/><item><title>로컬 LLM 가속 엔진 비교: llama.cpp vs vLLM vs MLX</title><link>https://cdecl.github.io/devops/llm-inference-engines-comparison/</link><pubDate>Tue, 14 Apr 2026 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/devops/llm-inference-engines-comparison/</guid><description>&lt;p&gt;오픈소스 대형 언어 모델(LLM)이 가파르게 발전하면서, 모델을 로컬 환경이나 자체 서버에서 빠르고 효율적으로 서빙하기 위한 &amp;lsquo;추론(Inference) 가속 엔진&amp;rsquo;의 중요성이 커지고 있습니다. 각 도구들은 태생적인 개발 목적과 메인으로 타겟팅하는 하드웨어가 다르기 때문에 상황에 맞는 엔진을 선택하는 것이 필수적입니다.&lt;/p&gt;
 &lt;p&gt;이 글에서는 현재 로컬 구동 및 서버 LLM 서빙 체계의 3대장이라 부를 수 있는 &lt;strong&gt;llama.cpp&lt;/strong&gt;, &lt;strong&gt;vLLM&lt;/strong&gt;, 그리고 &lt;strong&gt;MLX&lt;/strong&gt;의 개발 목적, 기술적 장점, 지원 모델 포맷, 간단한 실행 방법을 비교해 보겠습니다.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="1-llamacpp"&gt;1. llama.cpp&lt;/h2&gt;
@@ -59,7 +59,7 @@
 &lt;h2 id="3-mlx-apple"&gt;3. MLX (Apple)&lt;/h2&gt;
 &lt;h3 id="-개발-목적-및-플랫폼-언어-2"&gt;📌 개발 목적 및 플랫폼 언어&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;개발 목적&lt;/strong&gt;: 애플(Apple) 내 머신러닝 연구팀이 직접 주도하여, **Apple Silicon(M1, M2, M3 등)**의 구조적 장점을 100% 끌어내어 기계학습 모델의 트레이닝 및 초안 서빙 연구를 원활하게 만들기 위해 탄생했습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;개발 목적&lt;/strong&gt;: 애플(Apple) 내 머신러닝 연구팀이 직접 주도하여, &lt;strong&gt;Apple Silicon(M1, M2, M3 등)&lt;/strong&gt; 의 구조적 장점을 100% 끌어내어 기계학습 모델의 트레이닝 및 초안 서빙 연구를 원활하게 만들기 위해 탄생했습니다.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;플랫폼 및 언어&lt;/strong&gt;: &lt;code&gt;C++&lt;/code&gt; 및 &lt;code&gt;Python&lt;/code&gt; (macOS / Apple Silicon 전용)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="-목표-및-특장점-2"&gt;🎯 목표 및 특장점&lt;/h3&gt;
@@ -69,7 +69,7 @@
 &lt;/ul&gt;
 &lt;h3 id="-지원-모델-특징-및-포맷-2"&gt;📦 지원 모델 특징 및 포맷&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;포맷&lt;/strong&gt;: 허깅페이스 구조를 따르되 Apple의 칩 연산 구조에 최적화된 **MLX 변환 포맷(.safetensors 기반)**을 사용합니다. 주로 허깅페이스의 &lt;code&gt;mlx-community&lt;/code&gt; 채널 등을 통해 변환된 가중치들을 배포 및 다운로드할 수 있습니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;포맷&lt;/strong&gt;: 허깅페이스 구조를 따르되 Apple의 칩 연산 구조에 최적화된 &lt;strong&gt;MLX 변환 포맷(.safetensors 기반)&lt;/strong&gt; 을 사용합니다. 주로 허깅페이스의 &lt;code&gt;mlx-community&lt;/code&gt; 채널 등을 통해 변환된 가중치들을 배포 및 다운로드할 수 있습니다.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;자동 다운로드 및 저장 위치&lt;/strong&gt;: Python API 및 CLI 환경에서 허깅페이스 모델 ID를 지정해 주면, 누락된 가중치 파일을 &lt;strong&gt;자동으로 다운로드&lt;/strong&gt;합니다. 이 역시 표준 규칙에 따라 로컬의 &lt;code&gt;~/.cache/huggingface/hub/&lt;/code&gt; 경로 하위에 저장됩니다.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="-간단한-설치-및-실행-방법-2"&gt;🚀 간단한 설치 및 실행 방법&lt;/h3&gt;

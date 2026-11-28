@@ -9,7 +9,7 @@ grep -E 'a(b+|c)d' file.txt PCRE 활용: 복잡한 패턴은 ripgrep 또는 GNU 
 rg 'a(?=b)c' file.txt 명시적 옵션: 정규 표현식 유형 명시.
 sed -E 's/a(b+|c)d/x\1y/' file.txt 플랫폼 테스트: GNU/Linux와 BSD/macOS에서 호환성 확인.
 echo "abbc" | rg 'a(b+|c)d' ...</p></div><footer class=entry-footer><span title='2025-05-20 00:00:00 +0900 KST'>2025년 5월 20일</span>&nbsp;·&nbsp;<span>Byung Kyu KIM</span></footer><a class=entry-link aria-label="post link to 정규 표현식(BRE, ERE, PCRE) 기능 비교 및 명령어 지원 가이드" href=https://cdecl.github.io/devops/regexp-bre-ere-pcre/></a></article><article class="post-entry tag-entry"><header class=entry-header><h2 class=entry-hint-parent>sed - pattern capture substitute 활용</h2></header><div class=entry-content><p>sed 명령어: 텍스트 패턴 캡처와 치환 활용법
-sed는 파일이나 텍스트 스트림의 내용에서 특정 패턴을 찾아 변경하는 데 유용한 **스트림 편집기(Stream Editor)**입니다.
+sed는 파일이나 텍스트 스트림의 내용에서 특정 패턴을 찾아 변경하는 데 유용한 스트림 편집기(Stream Editor) 입니다.
 특히 정규 표현식 기능을 통해 텍스트의 특정 부분을 캡처하고 치환하는 기능이 강력합니다.
 이번 글에서는 -E 및 -r 옵션을 사용하여 더 간편하게 캡처 그룹을 생성하고 치환하는 방법을 소개하겠습니다.
 1. sed 명령어 정의 및 용도 sed는 파일이나 텍스트를 자동으로 조작하는 명령어로, 주로 Linux 및 Unix 환경에서 사용됩니다.

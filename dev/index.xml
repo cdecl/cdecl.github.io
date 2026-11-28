@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Devs on cdeclog</title><link>https://cdecl.github.io/dev/</link><description>Recent content in Devs on cdeclog</description><generator>Hugo -- 0.170.0</generator><language>ko-kr</language><lastBuildDate>Sun, 29 Mar 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://cdecl.github.io/dev/index.xml" rel="self" type="application/rss+xml"/><item><title>AI 에이전트를 길들이는 기술: 하네스 엔지니어링(Harness Engineering)의 모든 것</title><link>https://cdecl.github.io/dev/harness-engineering-ai/</link><pubDate>Sun, 29 Mar 2026 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/harness-engineering-ai/</guid><description>&lt;h1 id="하네스-엔지니어링harness-engineering이란"&gt;하네스 엔지니어링(Harness Engineering)이란?&lt;/h1&gt;
-&lt;p&gt;최근 AI 에이전트(AI Agent)의 발전과 함께 소프트웨어 개발 생태계에서 새롭게 대두되고 있는 개념이 바로 **하네스 엔지니어링(Harness Engineering)**입니다.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Devs on cdeclog</title><link>https://cdecl.github.io/dev/</link><description>Recent content in Devs on cdeclog</description><generator>Hugo -- 0.170.1</generator><language>ko-kr</language><lastBuildDate>Sun, 29 Mar 2026 00:00:00 +0900</lastBuildDate><atom:link href="https://cdecl.github.io/dev/index.xml" rel="self" type="application/rss+xml"/><item><title>AI 에이전트를 길들이는 기술: 하네스 엔지니어링(Harness Engineering)의 모든 것</title><link>https://cdecl.github.io/dev/harness-engineering-ai/</link><pubDate>Sun, 29 Mar 2026 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/harness-engineering-ai/</guid><description>&lt;h1 id="하네스-엔지니어링harness-engineering이란"&gt;하네스 엔지니어링(Harness Engineering)이란?&lt;/h1&gt;
+&lt;p&gt;최근 AI 에이전트(AI Agent)의 발전과 함께 소프트웨어 개발 생태계에서 새롭게 대두되고 있는 개념이 바로 &lt;strong&gt;하네스 엔지니어링(Harness Engineering)&lt;/strong&gt; 입니다.&lt;/p&gt;
 &lt;p&gt;말과 마차를 연결하는 장비인 &amp;lsquo;하네스(마구)&amp;lsquo;에서 유래한 이 용어는, &lt;strong&gt;강력하지만 예측이 어려운 AI 에이전트가 안전하고 신뢰할 수 있는 방식으로 목표를 수행하도록 환경을 조성하고 관리하는 기술&lt;/strong&gt;을 의미합니다. 통제되지 않은 야생마 같은 AI 모델에 안장을 얹어 목적지까지 안전하게 이끄는 일련의 과정이라 할 수 있습니다.&lt;/p&gt;
 &lt;h3 id="궁극적인-목표"&gt;궁극적인 목표&lt;/h3&gt;
-&lt;p&gt;하네스 엔지니어링의 궁극적인 목표는 **&amp;ldquo;AI를 단순한 조수(Copilot) 수준을 넘어, 신뢰할 수 있고 자율적인 동료(Agent)로 운영하는 시스템을 구축하는 것&amp;rdquo;**입니다. 이를 통해 개발자는 코드 작성 자체에 매달리기보다 AI가 잘 일할 수 있는 환경(도구, 권한, 컨텍스트)을 설계하고, 결과물의 품질과 안정성을 보장하는 아키텍트의 역할을 수행하게 됩니다.&lt;/p&gt;</description></item><item><title>Async/Await의 본질: 우리는 왜 '기다림'을 '멈춤'으로 착각하는가?</title><link>https://cdecl.github.io/dev/async-await-core/</link><pubDate>Fri, 06 Feb 2026 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/async-await-core/</guid><description>&lt;p&gt;Async/Await의 본질: 우리는 왜 &amp;lsquo;기다림&amp;rsquo;을 &amp;lsquo;멈춤&amp;rsquo;으로 착각하는가?&lt;/p&gt;
+&lt;p&gt;하네스 엔지니어링의 궁극적인 목표는 &lt;strong&gt;&amp;ldquo;AI를 단순한 조수(Copilot) 수준을 넘어, 신뢰할 수 있고 자율적인 동료(Agent)로 운영하는 시스템을 구축하는 것&amp;rdquo;&lt;/strong&gt; 입니다. 이를 통해 개발자는 코드 작성 자체에 매달리기보다 AI가 잘 일할 수 있는 환경(도구, 권한, 컨텍스트)을 설계하고, 결과물의 품질과 안정성을 보장하는 아키텍트의 역할을 수행하게 됩니다.&lt;/p&gt;</description></item><item><title>Async/Await의 본질: 우리는 왜 '기다림'을 '멈춤'으로 착각하는가?</title><link>https://cdecl.github.io/dev/async-await-core/</link><pubDate>Fri, 06 Feb 2026 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/async-await-core/</guid><description>&lt;p&gt;Async/Await의 본질: 우리는 왜 &amp;lsquo;기다림&amp;rsquo;을 &amp;lsquo;멈춤&amp;rsquo;으로 착각하는가?&lt;/p&gt;
 &lt;p&gt;많은 개발자가 &lt;code&gt;await&lt;/code&gt;를 보면 &amp;ldquo;코드가 여기서 멈춘다&amp;quot;라고 직관적으로 이해합니다. 하지만 이는 논리적 흐름의 멈춤일 뿐, 물리적인 스레드가 멈추는 블로킹은 아닙니다. async/await는 동기 코드처럼 보이게 만들면서, 실제로는 실행 흐름을 나눠 코루틴처럼 동작합니다.&lt;/p&gt;
 &lt;p&gt;이 글은 JavaScript, Python, C#을 비교해 async/await가 어떻게 &amp;ldquo;동기처럼 보이는 비동기&amp;quot;를 만드는지 설명합니다.&lt;/p&gt;
 &lt;h2 id="1-가장-큰-오해-멈춤이-아니라-양보"&gt;1. 가장 큰 오해: 멈춤이 아니라 양보&lt;/h2&gt;
@@ -90,7 +90,7 @@
 &lt;p&gt;&lt;code&gt;git checkout &amp;lt;commit&amp;gt; -- &amp;lt;file&amp;gt;&lt;/code&gt;: 특정 커밋에 해당하는 파일의 버전으로 현재 작업 디렉터리의 파일을 덮어씁니다.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Github에서 사용되는 주요 라이선스 종류 및 허용, 제약 사항</title><link>https://cdecl.github.io/dev/github-open-source-licenses/</link><pubDate>Thu, 11 Dec 2025 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/github-open-source-licenses/</guid><description>&lt;p&gt;오픈 소스 프로젝트를 시작하거나 기여할 때 가장 먼저 고려해야 할 것 중 하나는 **라이선스(License)**입니다. Github에는 수많은 프로젝트가 존재하며, 각 프로젝트는 코드 사용에 대한 권리와 의무를 규정하는 라이선스를 가지고 있습니다.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Github에서 사용되는 주요 라이선스 종류 및 허용, 제약 사항</title><link>https://cdecl.github.io/dev/github-open-source-licenses/</link><pubDate>Thu, 11 Dec 2025 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/github-open-source-licenses/</guid><description>&lt;p&gt;오픈 소스 프로젝트를 시작하거나 기여할 때 가장 먼저 고려해야 할 것 중 하나는 &lt;strong&gt;라이선스(License)&lt;/strong&gt; 입니다. Github에는 수많은 프로젝트가 존재하며, 각 프로젝트는 코드 사용에 대한 권리와 의무를 규정하는 라이선스를 가지고 있습니다.&lt;/p&gt;
 &lt;p&gt;라이선스를 제대로 이해하지 못하고 코드를 사용하면 법적 분쟁에 휘말릴 수 있습니다. 이 글에서는 Github에서 가장 널리 사용되는 주요 오픈 소스 라이선스들의 특징과 허용 범위, 제약 사항을 정리해 봅니다.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="1-mit-라이선스-mit-license"&gt;1. MIT 라이선스 (MIT License)&lt;/h2&gt;
@@ -98,7 +98,7 @@
 &lt;p&gt;특히 CDN(Content Delivery Network)을 사용하는 경우, 이 정책들을 정확히 이해하지 못하면 예측하지 못한 로드 오류(CORS/CORP 에러)에 직면하게 됩니다.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="1-웹-보안의-근간-출처origin와-sop"&gt;1. 웹 보안의 근간: 출처(Origin)와 SOP&lt;/h2&gt;
-&lt;p&gt;웹 보안의 모든 논의는 **출처(Origin)**의 개념에서 시작됩니다.&lt;/p&gt;
+&lt;p&gt;웹 보안의 모든 논의는 &lt;strong&gt;출처(Origin)&lt;/strong&gt; 의 개념에서 시작됩니다.&lt;/p&gt;
 &lt;h3 id="1-1-출처origin의-정의"&gt;1-1. 출처(Origin)의 정의&lt;/h3&gt;
 &lt;p&gt;두 URL이 동일한 출처가 되기 위해서는 다음 세 가지 요소가 모두 일치해야 합니다.&lt;/p&gt;
 &lt;ol&gt;
@@ -109,7 +109,7 @@
 &lt;h3 id="1-2-동일-출처-정책-sop-same-origin-policy"&gt;1-2. 동일 출처 정책 (SOP: Same-Origin Policy)&lt;/h3&gt;
 &lt;p&gt;SOP는 웹 브라우저의 가장 기본적인 보안 정책입니다.&lt;/p&gt;</description></item><item><title>락프리(Lock-Free) 알고리즘 이해하기</title><link>https://cdecl.github.io/dev/lock-free-algorithm/</link><pubDate>Sun, 07 Dec 2025 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/lock-free-algorithm/</guid><description>&lt;p&gt;멀티스레드 프로그래밍 환경에서 동시성 제어는 성능과 직결되는 매우 중요한 문제입니다. 이번 글에서는 전통적인 락 기반 동시성 제어의 한계를 극복하기 위해 등장한 &lt;strong&gt;락프리(Lock-Free) 알고리즘&lt;/strong&gt;에 대해 알아보고, 그 개념과 구현 방법, 그리고 장단점을 살펴보겠습니다.&lt;/p&gt;
 &lt;h2 id="락프리-알고리즘이란"&gt;락프리 알고리즘이란?&lt;/h2&gt;
-&lt;p&gt;**락프리(Lock-Free)**는 이름 그대로 &lt;strong&gt;&amp;ldquo;자물쇠(Lock) 없이&amp;rdquo;&lt;/strong&gt; 여러 스레드가 동시에 데이터를 처리하는 기술입니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;락프리(Lock-Free)&lt;/strong&gt; 는 이름 그대로 &lt;strong&gt;&amp;ldquo;자물쇠(Lock) 없이&amp;rdquo;&lt;/strong&gt; 여러 스레드가 동시에 데이터를 처리하는 기술입니다.&lt;/p&gt;
 &lt;p&gt;쉽게 비유하자면 &lt;strong&gt;회전문&lt;/strong&gt;과 같습니다.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;락(Lock)&lt;/strong&gt;: 한 번에 한 명만 들어갈 수 있는 화장실입니다. 누군가 안에 있으면 밖에서 열쇠를 받을 때까지 마냥 기다려야 합니다.&lt;/li&gt;
@@ -117,15 +117,15 @@
 &lt;/ul&gt;
 &lt;p&gt;락프리는 시스템 전체가 멈추는 일(Deadlock) 없이, 누군가는 반드시 작업을 완료한다는 것을 보장합니다.&lt;/p&gt;</description></item><item><title>Linux vs Windows 쓰레딩 모델 비교</title><link>https://cdecl.github.io/dev/linux-vs-windows-threading/</link><pubDate>Sat, 22 Nov 2025 00:00:00 +0900</pubDate><guid>https://cdecl.github.io/dev/linux-vs-windows-threading/</guid><description>&lt;p&gt;쓰레드는 운영체제가 프로세스 내에서 작업을 병렬로 실행하기 위해 사용하는 &lt;strong&gt;기본 실행 단위&lt;/strong&gt;입니다. 리눅스와 윈도우는 이 쓰레드를 관리하고 스케줄링하는 방식에서 서로 다른 모델을 채택하고 있으며, 이러한 차이는 시스템 성능과 프로그래밍 방식에 영향을 미칩니다.&lt;/p&gt;
 &lt;h2 id="-리눅스-쓰레딩-모델-n1-및-11-혼합-nptl"&gt;🐧 리눅스 쓰레딩 모델: N:1 및 1:1 혼합 (NPTL)&lt;/h2&gt;
-&lt;p&gt;리눅스는 역사적으로 다양한 쓰레딩 모델을 거쳐왔으나, 현재는 **NPTL(Native POSIX Thread Library)**이라는 1:1 모델과 N:1 모델의 장점을 결합한 형태가 주류입니다.&lt;/p&gt;
+&lt;p&gt;리눅스는 역사적으로 다양한 쓰레딩 모델을 거쳐왔으나, 현재는 &lt;strong&gt;NPTL(Native POSIX Thread Library)&lt;/strong&gt; 이라는 1:1 모델과 N:1 모델의 장점을 결합한 형태가 주류입니다.&lt;/p&gt;
 &lt;h3 id="1-핵심-개념-경량-프로세스-lwp-lightweight-process"&gt;1. 핵심 개념: 경량 프로세스 (LWP, LightWeight Process)&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;리눅스 커널의 관점:&lt;/strong&gt; 리눅스 커널은 &lt;strong&gt;프로세스와 쓰레드를 구분하지 않고&lt;/strong&gt;, 모두 &lt;strong&gt;태스크(Task)&lt;/strong&gt; 또는 **경량 프로세스(LWP)**로 취급하고 스케줄링합니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;리눅스 커널의 관점:&lt;/strong&gt; 리눅스 커널은 &lt;strong&gt;프로세스와 쓰레드를 구분하지 않고&lt;/strong&gt;, 모두 &lt;strong&gt;태스크(Task)&lt;/strong&gt; 또는 &lt;strong&gt;경량 프로세스(LWP)&lt;/strong&gt; 로 취급하고 스케줄링합니다.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;쓰레드의 생성:&lt;/strong&gt; POSIX 쓰레드(pthreads) 라이브러리를 통해 쓰레드를 생성하면, 커널에 새로운 LWP가 생성됩니다. 이 LWP들은 부모 프로세스의 주소 공간, 파일 디스크립터 등을 공유하며, 각자의 실행 문맥(Context)을 가집니다.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="2-모델-유형-11-모델"&gt;2. 모델 유형: 1:1 모델&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;특징:&lt;/strong&gt; 사용자 공간의 **각 쓰레드(N)**가 커널 공간의 &lt;strong&gt;각각의 스케줄링 가능한 엔티티(1)&lt;/strong&gt;, 즉 LWP에 &lt;strong&gt;직접적으로 대응&lt;/strong&gt;됩니다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;특징:&lt;/strong&gt; 사용자 공간의 &lt;strong&gt;각 쓰레드(N)&lt;/strong&gt; 가 커널 공간의 &lt;strong&gt;각각의 스케줄링 가능한 엔티티(1)&lt;/strong&gt;, 즉 LWP에 &lt;strong&gt;직접적으로 대응&lt;/strong&gt;됩니다.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;장점:&lt;/strong&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;진정한 병렬성:&lt;/strong&gt; 멀티 코어 환경에서 여러 쓰레드가 &lt;strong&gt;동시에 병렬&lt;/strong&gt;로 실행될 수 있습니다.&lt;/li&gt;
@@ -189,7 +189,7 @@
 &lt;h2 id="정규식-탐색-기법-요약"&gt;정규식 탐색 기법 요약&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;정규식(Regular Expression)은 텍스트 패턴 매칭에 강력한 도구.&lt;/li&gt;
-&lt;li&gt;**전방탐색(Lookahead)**과 **후방탐색(Lookbehind)**은 특정 조건을 만족하는 패턴을 찾되, 그 조건 자체는 결과에 포함시키지 않는 고급 기법&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;전방탐색(Lookahead)&lt;/strong&gt; 과 &lt;strong&gt;후방탐색(Lookbehind)&lt;/strong&gt; 은 특정 조건을 만족하는 패턴을 찾되, 그 조건 자체는 결과에 포함시키지 않는 고급 기법&lt;/li&gt;
 &lt;/ul&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -281,7 +281,7 @@
 &lt;h2 id="playwright-pageget_by_role-가이드"&gt;Playwright &lt;code&gt;page.get_by_role&lt;/code&gt; 가이드&lt;/h2&gt;
 &lt;h3 id="1-pageget_by_role이란"&gt;1. &lt;code&gt;page.get_by_role&lt;/code&gt;이란?&lt;/h3&gt;
 &lt;p&gt;Playwright의 &lt;code&gt;page.get_by_role&lt;/code&gt; 메서드는 웹 페이지에서 요소를 역할(role)에 기반하여 탐색하는 강력한 도구입니다. 이는 접근성(Accessibility) 표준인 ARIA(Accessible Rich Internet Applications)를 활용하여 요소를 식별하며, HTML 태그 대신 사용자가 인식하는 기능적 역할을 기준으로 동작합니다.&lt;/p&gt;
-&lt;p&gt;**역할(role)**이란 요소가 웹 페이지에서 수행하는 목적을 정의하는 속성으로, 예를 들어 버튼(&lt;code&gt;button&lt;/code&gt;), 링크(&lt;code&gt;link&lt;/code&gt;), 입력 필드(&lt;code&gt;textbox&lt;/code&gt;) 등이 이에 해당합니다. &lt;code&gt;get_by_role&lt;/code&gt;는 이러한 역할과 선택적으로 &lt;code&gt;name&lt;/code&gt; 속성을 결합하여 요소를 정확히 찾아냅니다.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;역할(role)&lt;/strong&gt; 이란 요소가 웹 페이지에서 수행하는 목적을 정의하는 속성으로, 예를 들어 버튼(&lt;code&gt;button&lt;/code&gt;), 링크(&lt;code&gt;link&lt;/code&gt;), 입력 필드(&lt;code&gt;textbox&lt;/code&gt;) 등이 이에 해당합니다. &lt;code&gt;get_by_role&lt;/code&gt;는 이러한 역할과 선택적으로 &lt;code&gt;name&lt;/code&gt; 속성을 결합하여 요소를 정확히 찾아냅니다.&lt;/p&gt;
 &lt;h4 id="주요-기능"&gt;주요 기능&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;접근성 기반 탐색:&lt;/strong&gt; ARIA 표준을 준수하여 요소를 식별.&lt;/li&gt;

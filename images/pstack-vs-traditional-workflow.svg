@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 720" width="100%" height="100%" style="background-color: #0d1117; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#da3633" />
+      <stop offset="100%" stop-color="#f85149" />
+    </linearGradient>
+    <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#238636" />
+      <stop offset="100%" stop-color="#2ea043" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#f85149" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#3fb950" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1060" height="720" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="530" y="48" fill="#f0f6fc" font-size="30" font-weight="bold" text-anchor="middle">기존 AI 에이전트 vs pstack 워크플로우</text>
+  <text x="530" y="78" fill="#8b949e" font-size="19" text-anchor="middle">즉흥적 코드 패치(Ad-hoc)에서 하네스 기반 과학적 엔지니어링으로의 전환</text>
+
+  <!-- Left Column: Traditional Ad-hoc Agent -->
+  <g transform="translate(40, 106)" filter="url(#shadow)">
+    <rect width="475" height="584" rx="12" fill="#161b22" stroke="#da3633" stroke-width="1.8"/>
+    <rect x="16" y="16" width="443" height="48" rx="8" fill="url(#grad-red)"/>
+    <text x="237" y="48" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">기존 일반 에이전트 (즉흥적 반응)</text>
+
+    <!-- Step 1 -->
+    <rect x="16" y="84" width="443" height="92" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="32" y="118" fill="#ff7b72" font-size="20" font-weight="bold">1. 즉시 코드 편집 착수</text>
+    <text x="32" y="152" fill="#8b949e" font-size="17.5">설계 배경이나 영향 범위 파악 없이 수정 시작</text>
+
+    <path d="M 237 176 L 237 204" stroke="#f85149" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+
+    <!-- Step 2 -->
+    <rect x="16" y="210" width="443" height="92" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="32" y="244" fill="#ff7b72" font-size="20" font-weight="bold">2. 증상 완화 위주 임시 패치</text>
+    <text x="32" y="278" fill="#8b949e" font-size="17.5">표면적 에러만 회피 (예외 삼키기, 임시 분기)</text>
+
+    <path d="M 237 302 L 237 330" stroke="#f85149" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+
+    <!-- Step 3 -->
+    <rect x="16" y="336" width="443" height="92" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="32" y="370" fill="#ff7b72" font-size="20" font-weight="bold">3. 형식적 검증 또는 생략</text>
+    <text x="32" y="404" fill="#8b949e" font-size="17.5">"수정 완료했습니다"라는 텍스트 확신에 의존</text>
+
+    <path d="M 237 428 L 237 456" stroke="#f85149" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+
+    <!-- Step 4 -->
+    <rect x="16" y="462" width="443" height="100" rx="8" fill="#2d1619" stroke="#da3633" stroke-width="1.5"/>
+    <text x="32" y="498" fill="#ffa198" font-size="20" font-weight="bold">결과: AI Slop 및 회귀 버그 누적</text>
+    <text x="32" y="534" fill="#c9d1d9" font-size="17.5">장황한 설명, 불필요한 주석, 숨겨진 기술 부채</text>
+  </g>
+
+  <!-- Right Column: pstack Disciplined Workflow -->
+  <g transform="translate(545, 106)" filter="url(#shadow)">
+    <rect width="475" height="584" rx="12" fill="#161b22" stroke="#238636" stroke-width="1.8"/>
+    <rect x="16" y="16" width="443" height="48" rx="8" fill="url(#grad-green)"/>
+    <text x="237" y="48" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">pstack 하네스 (/poteto-mode)</text>
+
+    <!-- Step 1 -->
+    <rect x="16" y="84" width="443" height="92" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="32" y="118" fill="#3fb950" font-size="20" font-weight="bold">1. 선행 분석 (how · why)</text>
+    <text x="32" y="152" fill="#8b949e" font-size="17.5">동작 원리, 설계 의도, 변경 영향도 먼저 규명</text>
+
+    <path d="M 237 176 L 237 204" stroke="#3fb950" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+
+    <!-- Step 2 -->
+    <rect x="16" y="210" width="443" height="92" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="32" y="244" fill="#3fb950" font-size="20" font-weight="bold">2. 근본 원인 교정 (fix-root-causes)</text>
+    <text x="32" y="278" fill="#8b949e" font-size="17.5">최초 발생 지점 추적 및 arena 병렬 경쟁 설계</text>
+
+    <path d="M 237 302 L 237 330" stroke="#3fb950" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+
+    <!-- Step 3 -->
+    <rect x="16" y="336" width="443" height="92" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="32" y="370" fill="#3fb950" font-size="20" font-weight="bold">3. 증거 기반 검증 (tdd · prove-it)</text>
+    <text x="32" y="404" fill="#8b949e" font-size="17.5">Red-Green-Refactor 사이클과 런타임 증거 확보</text>
+
+    <path d="M 237 428 L 237 456" stroke="#3fb950" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+
+    <!-- Step 4 -->
+    <rect x="16" y="462" width="443" height="100" rx="8" fill="#132a1c" stroke="#2ea043" stroke-width="1.5"/>
+    <text x="32" y="498" fill="#56d364" font-size="20" font-weight="bold">결과: 정제된 산출물 (unslop)</text>
+    <text x="32" y="534" fill="#c9d1d9" font-size="17.5">군더더기 없는 코드, 명확한 보고, 신뢰 가능한 PR</text>
+  </g>
+</svg>
