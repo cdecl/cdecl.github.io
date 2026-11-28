@@ -132,7 +132,7 @@ Tailscale은 모든 포트를 암호화된 터널로 연결하지만, 특정 포
 - **HTTPS 443**: DERP 서버를 통한 릴레이 연결에 사용.
 
 ### 3. 접근 제어(ACL)로 포트 관리
-- **수정 위치**: Tailscale의 접근 제어(ACL)는 **관리 콘솔(Admin Console)**에서 수정합니다. [login.tailscale.com](https://login.tailscale.com)에 로그인한 후, **Access Controls** 페이지로 이동하면 JSON 형식의 정책 파일이 나타납니다. 이 파일을 직접 수정하여 규칙을 적용할 수 있습니다.
+- **수정 위치**: Tailscale의 접근 제어(ACL)는 **관리 콘솔(Admin Console)** 에서 수정합니다. [login.tailscale.com](https://login.tailscale.com)에 로그인한 후, **Access Controls** 페이지로 이동하면 JSON 형식의 정책 파일이 나타납니다. 이 파일을 직접 수정하여 규칙을 적용할 수 있습니다.
 - **예시** (SSH 포트 22만 허용):
   ```json
   {

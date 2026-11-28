@@ -16,7 +16,7 @@ Playwright `page.get_by_role` 역할 기반 요소 탐색
 
 Playwright의 `page.get_by_role` 메서드는 웹 페이지에서 요소를 역할(role)에 기반하여 탐색하는 강력한 도구입니다. 이는 접근성(Accessibility) 표준인 ARIA(Accessible Rich Internet Applications)를 활용하여 요소를 식별하며, HTML 태그 대신 사용자가 인식하는 기능적 역할을 기준으로 동작합니다.  
 
-**역할(role)**이란 요소가 웹 페이지에서 수행하는 목적을 정의하는 속성으로, 예를 들어 버튼(`button`), 링크(`link`), 입력 필드(`textbox`) 등이 이에 해당합니다. `get_by_role`는 이러한 역할과 선택적으로 `name` 속성을 결합하여 요소를 정확히 찾아냅니다.  
+**역할(role)** 이란 요소가 웹 페이지에서 수행하는 목적을 정의하는 속성으로, 예를 들어 버튼(`button`), 링크(`link`), 입력 필드(`textbox`) 등이 이에 해당합니다. `get_by_role`는 이러한 역할과 선택적으로 `name` 속성을 결합하여 요소를 정확히 찾아냅니다.  
 
 #### 주요 기능  
 - **접근성 기반 탐색:** ARIA 표준을 준수하여 요소를 식별.  

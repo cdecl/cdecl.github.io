@@ -16,7 +16,7 @@ OpenClaw, Claude 데스크톱 앱, 혹은 로컬 기반의 여러 AI 에이전�
 AI 에이전트의 페르소나, 역할, 기본 규칙을 정의하기 위해 주로 `.md` 형태의 지침 파일을 사용합니다. (예: `agent.md`, `system_prompt.txt`, `SOUL.md` 등)
 
 **기술적 구현:**
-이러한 지침 파일은 LLM에 전달되는 **시스템 프롬프트(System Prompt)**로 로드됩니다. 에이전트 프로그램이 실행될 때 혹은 세션이 시작될 때 파일 시스템에서 문서를 읽어 LLM의 `system` 역할(role) 메시지에 주입합니다.
+이러한 지침 파일은 LLM에 전달되는 **시스템 프롬프트(System Prompt)** 로 로드됩니다. 에이전트 프로그램이 실행될 때 혹은 세션이 시작될 때 파일 시스템에서 문서를 읽어 LLM의 `system` 역할(role) 메시지에 주입합니다.
 
 **구현 샘플 (Python/가상코드):**
 ```python
@@ -51,7 +51,7 @@ response = llm_client.chat.completions.create(
 에이전트 시스템에서 가장 중요한 부분은 "언제 외부 도구를 부를 것인가" 그리고 "어떻게 실행할 것인가"입니다.
 
 ### 3.1 Tool Calling 판단 방법
-대부분의 현대적인 에이전트는 LLM 자체의 능력(Function Calling 기능)을 활용합니다. 개발자는 LLM API에 **가용한 툴의 명세서(Schema)**를 JSON 형태로 설명(Description), 파라미터(Parameters) 등과 함께 전달합니다.
+대부분의 현대적인 에이전트는 LLM 자체의 능력(Function Calling 기능)을 활용합니다. 개발자는 LLM API에 **가용한 툴의 명세서(Schema)** 를 JSON 형태로 설명(Description), 파라미터(Parameters) 등과 함께 전달합니다.
 LLM은 사용자의 요청을 분석하다가 자신의 내부 지식만으로 답변할 수 없는 작업(예: 로컬 파일 검색, 터미널 명령 실행, 웹 크롤링 등)이라 판단하면, 일반 텍스트 답변이 아닌 **Tool Call 객체**를 반환합니다.
 
 ### 3.2 Tool 호출 및 실행 흐름

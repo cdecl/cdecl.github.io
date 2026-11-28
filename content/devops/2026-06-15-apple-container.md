@@ -11,7 +11,7 @@ tags:
 
 macOS 환경에서 Linux 컨테이너를 실행하는 것은 오랫동안 백엔드 개발자들의 일상이었습니다. 하지만 지금까지는 이를 위해 Docker Desktop, OrbStack, Colima 등 서드파티 가상화 도구에 의존해야만 했습니다. 이 도구들은 호스트 OS(macOS) 위에 무거운 Linux 가상 머신(VM)을 띄우고 그 안에서 컨테이너들을 실행하는 구조였기 때문에, 자원 소모와 성능 저하라는 고질적인 아쉬움이 있었습니다.
 
-이러한 문제를 해결하기 위해 애플(Apple)이 공식 오픈소스로 공개한 프로젝트가 바로 **Apple Container(apple/container)**입니다. macOS 15 및 26(WWDC26 발표)을 거치며 크게 강화된 이 툴은 애플 실리콘(Apple Silicon)에 최적화된 하드웨어 가상화 기술을 기반으로, macOS 내에서 고성능의 Linux 컨테이너 환경을 네이티브하게 제공합니다.
+이러한 문제를 해결하기 위해 애플(Apple)이 공식 오픈소스로 공개한 프로젝트가 바로 **Apple Container(apple/container)** 입니다. macOS 15 및 26(WWDC26 발표)을 거치며 크게 강화된 이 툴은 애플 실리콘(Apple Silicon)에 최적화된 하드웨어 가상화 기술을 기반으로, macOS 내에서 고성능의 Linux 컨테이너 환경을 네이티브하게 제공합니다.
 
 이번 글에서는 **Apple Container의 핵심 개요, 기존 대체 툴과의 비교, 설치 방법, 기본 사용법, 그리고 WWDC26에서 강화된 혁신적인 'Container Machine' 기능**까지 상세히 알아보겠습니다.
 
@@ -22,7 +22,7 @@ macOS 환경에서 Linux 컨테이너를 실행하는 것은 오랫동안 백엔
 **Apple Container**는 Apple Silicon Mac에서 OCI(Open Container Initiative) 규격의 Linux 컨테이너를 가볍고 안전하게 실행하기 위해 설계된 시스템 레벨의 도구입니다.
 
 ### 🛡️ 'One-VM-per-Container' 아키텍처
-기존 도구들이 하나의 거대한 공유 VM 내에서 네임스페이스를 분할하여 여러 컨테이너를 실행했던 것과 달리, Apple Container는 애플의 **`Virtualization.framework`**와 전용 **`Containerization` Swift 프레임워크**를 사용하여 **컨테이너마다 독립된 가볍고 격리된 Micro-VM**을 즉각적으로 띄웁니다.
+기존 도구들이 하나의 거대한 공유 VM 내에서 네임스페이스를 분할하여 여러 컨테이너를 실행했던 것과 달리, Apple Container는 애플의 **`Virtualization.framework`** 와 전용 **`Containerization` Swift 프레임워크**를 사용하여 **컨테이너마다 독립된 가볍고 격리된 Micro-VM**을 즉각적으로 띄웁니다.
 
 이 구조는 다음과 같은 강력한 이점을 제공합니다.
 * **보안 및 격리성:** 하드웨어 가상화 수준에서 컨테이너가 완벽히 격리되므로 멀티테넌트 환경이나 보안이 중요한 개발 테스트 환경에서 탁월한 안정성을 보장합니다.

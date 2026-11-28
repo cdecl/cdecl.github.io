@@ -24,7 +24,7 @@ Python 기반의 웹 프레임워크인 **Flask**나 **FastAPI**를 개발한 �
 
 ## 2. Vercel과 Github 소스 저장소의 관계
 
-Vercel은 **Git 중심(Git-centric)**의 배포 워크플로우를 가집니다. 즉, 코드를 Github(또는 Gitlab, Bitbucket)에 올리는 행위 자체가 배포의 시작점이 됩니다.
+Vercel은 **Git 중심(Git-centric)** 의 배포 워크플로우를 가집니다. 즉, 코드를 Github(또는 Gitlab, Bitbucket)에 올리는 행위 자체가 배포의 시작점이 됩니다.
 
 ### 배포를 위해 필요한 사항
 1.  **Github Repository**: 배포할 Flask/FastAPI 프로젝트가 Github 리포지토리에 올라가 있어야 합니다.
@@ -55,7 +55,7 @@ Vercel은 **Git 중심(Git-centric)**의 배포 워크플로우를 가집니다.
 Vercel에 프로젝트를 연결하고 배포하는 과정은 매우 직관적입니다.
 
 ### 3.1 Github의 Vercel 어플리케이션 설치 및 권한 부여
-Vercel 회원가입 후 'New Project'를 생성할 때 Github 계정을 연동하게 됩니다. 이때 **Vercel Github App**을 설치하게 되는데, 보안을 위해 **모든 리포지토리(All repositories)**에 접근 권한을 줄지, 아니면 **특정 리포지토리(Only select repositories)**만 허용할지 선택할 수 있습니다. 필요한 리포지토리만 선택하여 권한을 부여하는 것이 좋습니다.
+Vercel 회원가입 후 'New Project'를 생성할 때 Github 계정을 연동하게 됩니다. 이때 **Vercel Github App**을 설치하게 되는데, 보안을 위해 **모든 리포지토리(All repositories)** 에 접근 권한을 줄지, 아니면 **특정 리포지토리(Only select repositories)** 만 허용할지 선택할 수 있습니다. 필요한 리포지토리만 선택하여 권한을 부여하는 것이 좋습니다.
 
 ### 3.2 Vercel의 소스 선택 및 Import
 1.  Vercel 대시보드에서 **Add New > Project**를 클릭합니다.
@@ -137,7 +137,7 @@ vercel env pull .env
 이렇게 하면 팀원들과 비밀키를 메신저로 주고받을 필요 없이 안전하게 동기화할 수 있습니다.
 
 ### 5.4 Vercel 시스템 환경 변수 및 확인 방법
-Vercel은 사용자가 정의한 변수 외에도 배포 환경에 대한 정보를 담은 **시스템 환경 변수(System Environment Variables)**를 자동으로 주입합니다.
+Vercel은 사용자가 정의한 변수 외에도 배포 환경에 대한 정보를 담은 **시스템 환경 변수(System Environment Variables)** 를 자동으로 주입합니다.
 *   `VERCEL_ENV`: 현재 환경 (production, preview, development)
 *   `VERCEL_URL`: 배포된 URL (프로토콜 제외)
 *   `VERCEL_REGION`: 배포된 리전 (예: icn1)

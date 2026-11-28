@@ -19,7 +19,7 @@ tags:
 
 그런데 한 가지 질문이 남습니다. **"중앙 계정 로그인이나 제어 플레인(Control Plane), 관리자(root) 권한 없이, 오직 Tailscale의 순수한 데이터 플레인(Data Plane)과 NAT 통과 기술만 활용할 수는 없을까?"**
 
-이 질문에 대한 Tailscale의 공식 해답이 바로 **Tailcat (`tailscale/tailcat`)**입니다.
+이 질문에 대한 Tailscale의 공식 해답이 바로 **Tailcat (`tailscale/tailcat`)** 입니다.
 
 이 글에서는 Tailcat의 탄생 배경과 `netcat`과의 철학적 공유점, 내부 통신 매커니즘, 그리고 서버의 22번 포트(`sshd`)를 안전하게 프록시하여 접속하는 실전 시뮬레이션 및 유용한 팁을 상세히 다룹니다.
 

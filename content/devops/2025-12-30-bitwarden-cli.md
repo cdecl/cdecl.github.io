@@ -37,7 +37,7 @@ Bitwarden Secrets Manager CLI(`bws`)는 GitHub 릴리즈 페이지에서 직접 
 
 ## 기본 사용법: 인증 및 구성
 
-`bws`는 사용자 계정으로 로그인하는 `bw` (Bitwarden Password Manager CLI)와 달리, 머신 계정의 **접근 토큰(Access Token)**을 사용하여 인증합니다.
+`bws`는 사용자 계정으로 로그인하는 `bw` (Bitwarden Password Manager CLI)와 달리, 머신 계정의 **접근 토큰(Access Token)** 을 사용하여 인증합니다.
 
 ### BWS_ACCESS_TOKEN 획득 방법
 
@@ -289,7 +289,7 @@ done
     -   사용자가 수행할 작업을 선택할 수 있도록 `select` 문으로 메뉴를 제공합니다.
     -   **목록 조회:** `bws secret list`의 전체 결과에서 선택된 `PROJECT_ID`와 일치하는 비밀들만 `jq`로 필터링하여 보여줍니다.
     -   **특정 비밀 조회:** 사용자로부터 `KEY`를 입력받아, 해당하는 비밀의 `ID`를 `jq`로 찾은 뒤 `bws secret get`을 호출합니다.
-    -   **생성/수정:** `VALUE`를 입력받을 때, **직접 입력(Direct Input)** 또는 **파일 경로(From File Path)**를 선택할 수 있도록 하여, 여러 줄로 된 비밀 값(예: 인증서, 비공개 키)도 쉽게 처리할 수 있습니다.
+    -   **생성/수정:** `VALUE`를 입력받을 때, **직접 입력(Direct Input)** 또는 **파일 경로(From File Path)** 를 선택할 수 있도록 하여, 여러 줄로 된 비밀 값(예: 인증서, 비공개 키)도 쉽게 처리할 수 있습니다.
     -   **삭제:** 삭제할 비밀의 `KEY`를 입력받아, 해당하는 `ID`를 찾아 `bws secret delete`를 실행합니다.
 
 이 스크립트를 약간만 수정하면, 특정 프레임워크에 맞는 설정 파일을 동적으로 생성하거나, 여러 비밀을 한 번에 업데이트하는 등 다양한 자동화 작업을 수행할 수 있습니다.
