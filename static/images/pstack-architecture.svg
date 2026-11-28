@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 780" width="100%" height="100%" style="background-color: #0d1117; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="grad-master" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8957e5" />
+      <stop offset="100%" stop-color="#a371f7" />
+    </linearGradient>
+    <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f6feb" />
+      <stop offset="100%" stop-color="#388bfd" />
+    </linearGradient>
+    <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#238636" />
+      <stop offset="100%" stop-color="#2ea043" />
+    </linearGradient>
+    <linearGradient id="grad-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d29922" />
+      <stop offset="100%" stop-color="#e3b341" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#8b949e" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1060" height="780" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="530" y="48" fill="#f0f6fc" font-size="32" font-weight="bold" text-anchor="middle">pstack 3계층 아키텍처</text>
+  <text x="530" y="78" fill="#8b949e" font-size="19" text-anchor="middle">AI 코딩 에이전트에 수석 엔지니어의 규율을 주입하는 엔지니어링 하네스</text>
+
+  <!-- Top Master Control Bar: /poteto-mode -->
+  <g transform="translate(40, 102)" filter="url(#shadow)">
+    <rect width="980" height="96" rx="10" fill="#161b22" stroke="#8957e5" stroke-width="2"/>
+    <rect x="16" y="18" width="220" height="60" rx="8" fill="url(#grad-master)"/>
+    <text x="126" y="56" fill="#ffffff" font-size="24" font-weight="bold" text-anchor="middle">/poteto-mode</text>
+    <text x="256" y="44" fill="#f0f6fc" font-size="22" font-weight="bold">마스터 오케스트레이션 모드</text>
+    <text x="256" y="74" fill="#8b949e" font-size="18">핵심 원칙 · 플레이북 · 서브에이전트 위임 · unslop 통합 제어</text>
+  </g>
+
+  <!-- Arrows down from Master -->
+  <path d="M 195 198 L 195 234" stroke="#8b949e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 530 198 L 530 234" stroke="#8b949e" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M 865 198 L 865 234" stroke="#8b949e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Layer 1: Modular Skills -->
+  <g transform="translate(40, 240)" filter="url(#shadow)">
+    <rect width="310" height="378" rx="10" fill="#161b22" stroke="#1f6feb" stroke-width="1.8"/>
+    <rect x="14" y="14" width="282" height="46" rx="6" fill="url(#grad-blue)"/>
+    <text x="155" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">1. 모듈식 스킬</text>
+
+    <text x="20" y="92" fill="#58a6ff" font-size="20" font-weight="bold">코어 · 조정 (Core)</text>
+    <text x="20" y="119" fill="#c9d1d9" font-size="17.5">poteto-help · bro · recall</text>
+    <text x="20" y="143" fill="#c9d1d9" font-size="17.5">reflect · sharpen · teach</text>
+
+    <text x="20" y="185" fill="#58a6ff" font-size="20" font-weight="bold">분석 · 설계 (Analysis)</text>
+    <text x="20" y="212" fill="#c9d1d9" font-size="17.5">how · why · architect · arena</text>
+    <text x="20" y="236" fill="#c9d1d9" font-size="17.5">swarm · interrogate · blast-radius</text>
+
+    <text x="20" y="278" fill="#58a6ff" font-size="20" font-weight="bold">품질 · 검증 (Quality)</text>
+    <text x="20" y="305" fill="#c9d1d9" font-size="17.5">tdd · unslop · correct</text>
+    <text x="20" y="329" fill="#c9d1d9" font-size="17.5">no-comments · technical-writing</text>
+    <text x="20" y="353" fill="#8b949e" font-size="16">benchmark-checklist 등</text>
+  </g>
+
+  <!-- Layer 2: 24 Engineering Principles -->
+  <g transform="translate(375, 240)" filter="url(#shadow)">
+    <rect width="310" height="378" rx="10" fill="#161b22" stroke="#d29922" stroke-width="1.8"/>
+    <rect x="14" y="14" width="282" height="46" rx="6" fill="url(#grad-orange)"/>
+    <text x="155" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">2. 엔지니어링 원칙 (24)</text>
+
+    <text x="20" y="92" fill="#e3b341" font-size="20" font-weight="bold">근본 원인 · 사고</text>
+    <text x="20" y="119" fill="#c9d1d9" font-size="17.5">• fix-root-causes</text>
+    <text x="20" y="143" fill="#c9d1d9" font-size="17.5">• attack-the-premise</text>
+    <text x="20" y="167" fill="#c9d1d9" font-size="17.5">• foundational-thinking</text>
+
+    <text x="20" y="209" fill="#e3b341" font-size="20" font-weight="bold">실행 · 증명 · 하네스</text>
+    <text x="20" y="236" fill="#c9d1d9" font-size="17.5">• prove-it-works</text>
+    <text x="20" y="260" fill="#c9d1d9" font-size="17.5">• guard-the-context-window</text>
+    <text x="20" y="284" fill="#c9d1d9" font-size="17.5">• encode-lessons-in-structure</text>
+    <text x="20" y="308" fill="#c9d1d9" font-size="17.5">• make-operations-idempotent</text>
+    <text x="20" y="332" fill="#c9d1d9" font-size="17.5">• subtract-before-you-add</text>
+    <text x="20" y="358" fill="#8b949e" font-size="16">외 boundary-discipline 등 16종</text>
+  </g>
+
+  <!-- Layer 3: Standard Playbooks -->
+  <g transform="translate(710, 240)" filter="url(#shadow)">
+    <rect width="310" height="378" rx="10" fill="#161b22" stroke="#238636" stroke-width="1.8"/>
+    <rect x="14" y="14" width="282" height="46" rx="6" fill="url(#grad-green)"/>
+    <text x="155" y="44" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">3. 표준 플레이북</text>
+
+    <text x="20" y="92" fill="#3fb950" font-size="20" font-weight="bold">진단 · 분석</text>
+    <text x="20" y="119" fill="#c9d1d9" font-size="17.5">investigation · bug fix · perf</text>
+    <text x="20" y="143" fill="#c9d1d9" font-size="17.5">hillclimb · runtime forensics</text>
+
+    <text x="20" y="185" fill="#3fb950" font-size="20" font-weight="bold">구현 · 평가</text>
+    <text x="20" y="212" fill="#c9d1d9" font-size="17.5">feature · refactoring · eval</text>
+    <text x="20" y="236" fill="#c9d1d9" font-size="17.5">prototype · visual parity</text>
+
+    <text x="20" y="278" fill="#3fb950" font-size="20" font-weight="bold">배포 · 자율 운영</text>
+    <text x="20" y="305" fill="#c9d1d9" font-size="17.5">babysit · shipping · opening a pr</text>
+    <text x="20" y="329" fill="#c9d1d9" font-size="17.5">autopilot-full · autopilot-stack</text>
+    <text x="20" y="353" fill="#8b949e" font-size="16">session pickup · worktree cleanup</text>
+  </g>
+
+  <!-- Bottom Runtime Compatibility Strip -->
+  <g transform="translate(40, 642)">
+    <rect width="980" height="110" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <text x="490" y="36" fill="#f0f6fc" font-size="19" font-weight="bold" text-anchor="middle">지원 에이전트 런타임 (SKILL.md 표준 · npx skills add backnotprop/pstack)</text>
+    <g transform="translate(28, 52)">
+      <rect x="0" y="0" width="172" height="40" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="86" y="27" fill="#c9d1d9" font-size="18" font-weight="600" text-anchor="middle">Claude Code</text>
+
+      <rect x="188" y="0" width="172" height="40" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="274" y="27" fill="#c9d1d9" font-size="18" font-weight="600" text-anchor="middle">Codex</text>
+
+      <rect x="376" y="0" width="172" height="40" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="462" y="27" fill="#c9d1d9" font-size="18" font-weight="600" text-anchor="middle">Cursor</text>
+
+      <rect x="564" y="0" width="172" height="40" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="650" y="27" fill="#c9d1d9" font-size="18" font-weight="600" text-anchor="middle">Pi</text>
+
+      <rect x="752" y="0" width="172" height="40" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="838" y="27" fill="#c9d1d9" font-size="18" font-weight="600" text-anchor="middle">OpenCode</text>
+    </g>
+  </g>
+</svg>
