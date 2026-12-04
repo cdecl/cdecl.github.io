@@ -25,14 +25,14 @@
   <rect width="800" height="520" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 
   <!-- Title -->
-  <text x="400" y="35" fill="#f0f6fc" font-size="20" font-weight="bold" text-anchor="middle">Herdr &amp; HC Architecture Overview</text>
-  <text x="400" y="55" fill="#8b949e" font-size="13" text-anchor="middle">Agent-Aware Terminal Multiplexer &amp; Core Control Flow</text>
+  <text x="400" y="35" fill="#f0f6fc" font-size="24" font-weight="bold" text-anchor="middle">Herdr &amp; HC Architecture Overview</text>
+  <text x="400" y="55" fill="#8b949e" font-size="16" text-anchor="middle">Agent-Aware Terminal Multiplexer &amp; Core Control Flow</text>
 
   <!-- 1. Top Layer: User / Scripts / AI Agents -->
   <g transform="translate(150, 80)" filter="url(#shadow)">
     <rect width="500" height="55" rx="8" fill="url(#grad-user)" stroke="#58a6ff" stroke-width="1"/>
-    <text x="250" y="25" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle">Users / Scripts / AI Agents</text>
-    <text x="250" y="43" fill="#c9d1d9" font-size="12" text-anchor="middle">Interactive Input, Orchestration Scripts, Autonomous Agents</text>
+    <text x="250" y="25" fill="#ffffff" font-size="18" font-weight="bold" text-anchor="middle">Users / Scripts / AI Agents</text>
+    <text x="250" y="43" fill="#c9d1d9" font-size="15" text-anchor="middle">Interactive Input, Orchestration Scripts, Autonomous Agents</text>
   </g>
 
   <!-- Arrows Top to Middle -->
@@ -43,17 +43,17 @@
   <!-- TUI Client -->
   <g transform="translate(100, 175)" filter="url(#shadow)">
     <rect width="270" height="70" rx="8" fill="url(#grad-client)" stroke="#56d364" stroke-width="1"/>
-    <text x="135" y="26" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">herdr (TUI Client)</text>
-    <text x="135" y="45" fill="#e6edf3" font-size="12" text-anchor="middle">Interactive Multiplexer UI / Ovis App</text>
-    <text x="135" y="60" fill="#aff5b4" font-size="11" text-anchor="middle">Visual Workspace &amp; Pane Management</text>
+    <text x="135" y="26" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">herdr (TUI Client)</text>
+    <text x="135" y="45" fill="#e6edf3" font-size="15" text-anchor="middle">Interactive Multiplexer UI / Ovis App</text>
+    <text x="135" y="60" fill="#aff5b4" font-size="14" text-anchor="middle">Visual Workspace &amp; Pane Management</text>
   </g>
 
   <!-- HC CLI Client -->
   <g transform="translate(430, 175)" filter="url(#shadow)">
     <rect width="270" height="70" rx="8" fill="url(#grad-client)" stroke="#56d364" stroke-width="1"/>
-    <text x="135" y="26" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">hc (Herdr Core CLI)</text>
-    <text x="135" y="45" fill="#e6edf3" font-size="12" text-anchor="middle">Headless Control &amp; Automation Tool</text>
-    <text x="135" y="60" fill="#aff5b4" font-size="11" text-anchor="middle">run, ls, attach, send, wait, read</text>
+    <text x="135" y="26" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">hc (Herdr Core CLI)</text>
+    <text x="135" y="45" fill="#e6edf3" font-size="15" text-anchor="middle">Headless Control &amp; Automation Tool</text>
+    <text x="135" y="60" fill="#aff5b4" font-size="14" text-anchor="middle">run, ls, attach, send, wait, read</text>
   </g>
 
   <!-- Arrows Middle to IPC -->
@@ -63,7 +63,7 @@
   <!-- 3. IPC / Protocol Layer -->
   <g transform="translate(150, 290)" filter="url(#shadow)">
     <rect width="500" height="40" rx="6" fill="#21262d" stroke="#f0883e" stroke-width="1.5"/>
-    <text x="250" y="25" fill="#ffa657" font-size="13" font-weight="bold" text-anchor="middle">Local Socket / IPC (OpenRPC Protocol)</text>
+    <text x="250" y="25" fill="#ffa657" font-size="16" font-weight="bold" text-anchor="middle">Local Socket / IPC (OpenRPC Protocol)</text>
   </g>
 
   <!-- Arrow IPC to Core -->
@@ -72,9 +72,9 @@
   <!-- 4. Core Daemon Layer -->
   <g transform="translate(150, 370)" filter="url(#shadow)">
     <rect width="500" height="65" rx="8" fill="url(#grad-core)" stroke="#d2a8ff" stroke-width="1"/>
-    <text x="250" y="24" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">herdr-core Daemon (Engine)</text>
-    <text x="250" y="43" fill="#e2c5ff" font-size="11" text-anchor="middle">PTY Persistence • Agent Lifecycle State Machine (OSC 7501)</text>
-    <text x="250" y="58" fill="#e2c5ff" font-size="11" text-anchor="middle">Screen Buffer &amp; Event Streaming (SSE / NDJSON)</text>
+    <text x="250" y="24" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">herdr-core Daemon (Engine)</text>
+    <text x="250" y="43" fill="#e2c5ff" font-size="14" text-anchor="middle">PTY Persistence • Agent Lifecycle State Machine (OSC 7501)</text>
+    <text x="250" y="58" fill="#e2c5ff" font-size="14" text-anchor="middle">Screen Buffer &amp; Event Streaming (SSE / NDJSON)</text>
   </g>
 
   <!-- Arrows Core to Panes -->
@@ -85,15 +85,15 @@
   <!-- 5. Bottom Layer: Panes / Agents -->
   <g transform="translate(100, 470)">
     <rect width="180" height="36" rx="6" fill="url(#grad-pane)" stroke="#ff7b72" stroke-width="1"/>
-    <text x="90" y="23" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">Pane: Claude Code</text>
+    <text x="90" y="23" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle">Pane: Claude Code</text>
   </g>
   <g transform="translate(310, 470)">
     <rect width="180" height="36" rx="6" fill="url(#grad-pane)" stroke="#ff7b72" stroke-width="1"/>
-    <text x="90" y="23" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">Pane: Codex Agent</text>
+    <text x="90" y="23" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle">Pane: Codex Agent</text>
   </g>
   <g transform="translate(520, 470)">
     <rect width="180" height="36" rx="6" fill="url(#grad-pane)" stroke="#ff7b72" stroke-width="1"/>
-    <text x="90" y="23" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">Pane: Build / Test</text>
+    <text x="90" y="23" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle">Pane: Build / Test</text>
   </g>
 
 </svg>
