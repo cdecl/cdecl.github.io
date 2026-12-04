@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 660" width="100%" height="100%" style="background-color: #0d1117; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#da3633" />
+      <stop offset="100%" stop-color="#f85149" />
+    </linearGradient>
+    <linearGradient id="grad-orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d29922" />
+      <stop offset="100%" stop-color="#e3b341" />
+    </linearGradient>
+    <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#238636" />
+      <stop offset="100%" stop-color="#2ea043" />
+    </linearGradient>
+    <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb" />
+      <stop offset="100%" stop-color="#388bfd" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#8b949e" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1060" height="660" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="530" y="44" fill="#f0f6fc" font-size="26" font-weight="bold" text-anchor="middle">TLS / SSH 3대 암호 요소와 양자내성(PQC) 전환 영역</text>
+  <text x="530" y="72" fill="#8b949e" font-size="15" text-anchor="middle">Shor 알고리즘(공개키 해독) vs Grover 알고리즘(대칭키 탐색 가속)에 따른 대응 전략</text>
+
+  <!-- Column 1: Key Exchange (Highest Urgency) -->
+  <g transform="translate(35, 100)" filter="url(#shadow)">
+    <rect width="310" height="430" rx="10" fill="#161b22" stroke="#da3633" stroke-width="2"/>
+    <rect x="14" y="14" width="282" height="48" rx="6" fill="url(#grad-red)"/>
+    <text x="155" y="44" fill="#ffffff" font-size="18" font-weight="bold" text-anchor="middle">2. 키 교환 (Key Exchange)</text>
+
+    <rect x="14" y="76" width="282" height="32" rx="4" fill="#321014" stroke="#da3633" stroke-width="1"/>
+    <text x="155" y="97" fill="#ff7b72" font-size="13" font-weight="bold" text-anchor="middle">PQC 핵심 교체 영역 (시급성: 최상)</text>
+
+    <text x="20" y="136" fill="#8b949e" font-size="12" font-weight="bold">기존 알고리즘</text>
+    <text x="20" y="158" fill="#f0f6fc" font-size="15" font-weight="600">DH · ECDH (P-256, X25519)</text>
+
+    <line x1="20" y1="176" x2="290" y2="176" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="200" fill="#8b949e" font-size="12" font-weight="bold">양자 컴퓨터 위협</text>
+    <text x="20" y="222" fill="#ff7b72" font-size="14" font-weight="bold">Shor 알고리즘에 의해 완전 해독</text>
+    <text x="20" y="244" fill="#c9d1d9" font-size="13">• HNDL (지금 수집 후 미래 복호화) 표적</text>
+    <text x="20" y="264" fill="#c9d1d9" font-size="13">• 과거 트래픽 기밀성 사후 붕괴 위험</text>
+
+    <line x1="20" y1="284" x2="290" y2="284" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="308" fill="#8b949e" font-size="12" font-weight="bold">표준 PQC 전환 방향</text>
+    <rect x="20" y="320" width="270" height="92" rx="6" fill="#21262d" stroke="#1f6feb" stroke-width="1"/>
+    <text x="32" y="344" fill="#58a6ff" font-size="14" font-weight="bold">FIPS 203: ML-KEM (Kyber)</text>
+    <text x="32" y="368" fill="#e6edf3" font-size="12.5">• TLS 1.3: X25519MLKEM768</text>
+    <text x="32" y="388" fill="#e6edf3" font-size="12.5">• OpenSSH: mlkem768x25519-sha256</text>
+    <text x="32" y="405" fill="#8b949e" font-size="11.5">(현재 하이브리드 기본 채택 완료)</text>
+  </g>
+
+  <!-- Column 2: Digital Signature & Auth -->
+  <g transform="translate(375, 100)" filter="url(#shadow)">
+    <rect width="310" height="430" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+    <rect x="14" y="14" width="282" height="48" rx="6" fill="url(#grad-orange)"/>
+    <text x="155" y="44" fill="#ffffff" font-size="18" font-weight="bold" text-anchor="middle">1. 전자서명 및 인증</text>
+
+    <rect x="14" y="76" width="282" height="32" rx="4" fill="#2d2009" stroke="#d29922" stroke-width="1"/>
+    <text x="155" y="97" fill="#e3b341" font-size="13" font-weight="bold" text-anchor="middle">PQC 필수 교체 영역 (PKI 전환 진행)</text>
+
+    <text x="20" y="136" fill="#8b949e" font-size="12" font-weight="bold">기존 알고리즘</text>
+    <text x="20" y="158" fill="#f0f6fc" font-size="15" font-weight="600">RSA · ECDSA · Ed25519</text>
+
+    <line x1="20" y1="176" x2="290" y2="176" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="200" fill="#8b949e" font-size="12" font-weight="bold">양자 컴퓨터 위협</text>
+    <text x="20" y="222" fill="#e3b341" font-size="14" font-weight="bold">Shor 알고리즘으로 서명 위조 가능</text>
+    <text x="20" y="244" fill="#c9d1d9" font-size="13">• 실시간 MITM / 서버·사용자 사칭 위협</text>
+    <text x="20" y="264" fill="#c9d1d9" font-size="13">• 과거 세션의 사후 위조는 불가</text>
+
+    <line x1="20" y1="284" x2="290" y2="284" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="308" fill="#8b949e" font-size="12" font-weight="bold">표준 PQC 전환 방향</text>
+    <rect x="20" y="320" width="270" height="92" rx="6" fill="#21262d" stroke="#d29922" stroke-width="1"/>
+    <text x="32" y="344" fill="#e3b341" font-size="14" font-weight="bold">FIPS 204/205: ML-DSA · SLH-DSA</text>
+    <text x="32" y="368" fill="#e6edf3" font-size="12.5">• TLS: PQC X.509 인증서 / 하이브리드</text>
+    <text x="32" y="388" fill="#e6edf3" font-size="12.5">• SSH: 호스트 키 및 사용자 인증 키</text>
+    <text x="32" y="405" fill="#8b949e" font-size="11.5">(큰 서명 크기 · CA/HSM 생태계 전환 중)</text>
+  </g>
+
+  <!-- Column 3: Symmetric Encryption -->
+  <g transform="translate(715, 100)" filter="url(#shadow)">
+    <rect width="310" height="430" rx="10" fill="#161b22" stroke="#238636" stroke-width="2"/>
+    <rect x="14" y="14" width="282" height="48" rx="6" fill="url(#grad-green)"/>
+    <text x="155" y="44" fill="#ffffff" font-size="18" font-weight="bold" text-anchor="middle">3. 대칭키 암호화</text>
+
+    <rect x="14" y="76" width="282" height="32" rx="4" fill="#0d2818" stroke="#238636" stroke-width="1"/>
+    <text x="155" y="97" fill="#3fb950" font-size="13" font-weight="bold" text-anchor="middle">알고리즘 교체 불필요 (키 길이 상향)</text>
+
+    <text x="20" y="136" fill="#8b949e" font-size="12" font-weight="bold">기존 알고리즘</text>
+    <text x="20" y="158" fill="#f0f6fc" font-size="15" font-weight="600">AES-128 · AES-256 · ChaCha20</text>
+
+    <line x1="20" y1="176" x2="290" y2="176" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="200" fill="#8b949e" font-size="12" font-weight="bold">양자 컴퓨터 위협</text>
+    <text x="20" y="222" fill="#3fb950" font-size="14" font-weight="bold">Grover 알고리즘 (탐색 강도 절반)</text>
+    <text x="20" y="244" fill="#c9d1d9" font-size="13">• AES-128 → 약 64-bit 보안 (취약 우려)</text>
+    <text x="20" y="264" fill="#c9d1d9" font-size="13">• AES-256 → 약 128-bit 보안 (안전)</text>
+
+    <line x1="20" y1="284" x2="290" y2="284" stroke="#30363d" stroke-width="1"/>
+
+    <text x="20" y="308" fill="#8b949e" font-size="12" font-weight="bold">표준 대응 방향</text>
+    <rect x="20" y="320" width="270" height="92" rx="6" fill="#21262d" stroke="#238636" stroke-width="1"/>
+    <text x="32" y="344" fill="#7ee787" font-size="14" font-weight="bold">256-bit AEAD 암호화 유지</text>
+    <text x="32" y="368" fill="#e6edf3" font-size="12.5">• AES-256-GCM / ChaCha20-Poly1305</text>
+    <text x="32" y="388" fill="#e6edf3" font-size="12.5">• CNSA 2.0: AES-256 필수 지정</text>
+    <text x="32" y="405" fill="#8b949e" font-size="11.5">(신규 PQC 대칭키 알고리즘 불필요)</text>
+  </g>
+
+  <!-- Bottom Summary Banner -->
+  <g transform="translate(35, 554)">
+    <rect width="990" height="82" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="16" y="18" width="140" height="46" rx="6" fill="url(#grad-blue)"/>
+    <text x="86" y="46" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle">실무 우선순위</text>
+    <text x="178" y="36" fill="#f0f6fc" font-size="15" font-weight="bold">1단계(즉시): 하이브리드 키 교환(ML-KEM) + AES-256 적용으로 HNDL 도청 차단</text>
+    <text x="178" y="60" fill="#c9d1d9" font-size="14">2단계(중기): PKI · X.509 인증서 · SSH 호스트/사용자 키의 ML-DSA 기반 인증 체계 이행</text>
+  </g>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" width="100%" height="100%" style="background-color: #0d1117; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <linearGradient id="grad-past" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#484f58" />
+      <stop offset="100%" stop-color="#6e7681" />
+    </linearGradient>
+    <linearGradient id="grad-present" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb" />
+      <stop offset="100%" stop-color="#388bfd" />
+    </linearGradient>
+    <linearGradient id="grad-future" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8957e5" />
+      <stop offset="100%" stop-color="#a371f7" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#8b949e" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1060" height="560" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="530" y="42" fill="#f0f6fc" font-size="25" font-weight="bold" text-anchor="middle">TLS / SSH 양자내성 암호(PQC) 진화 로드맵: 과거 · 현재 · 미래</text>
+  <text x="530" y="68" fill="#8b949e" font-size="14.5" text-anchor="middle">고전 암호 시대에서 하이브리드 과도기를 거쳐 NIST IR 8547 / CNSA 2.0 완전 전환까지</text>
+
+  <!-- Phase 1: Past -->
+  <g transform="translate(35, 96)" filter="url(#shadow)">
+    <rect width="300" height="360" rx="10" fill="#161b22" stroke="#484f58" stroke-width="1.5"/>
+    <rect x="14" y="14" width="272" height="44" rx="6" fill="url(#grad-past)"/>
+    <text x="150" y="42" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">과거 (고전 암호 정착기)</text>
+
+    <g transform="translate(16, 76)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="12" y="22" fill="#8b949e" font-size="12" font-weight="bold">키 교환 (Key Exchange)</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="14" font-weight="600">RSA 키 전송 → DHE → ECDHE</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">X25519 / P-256으로 PFS 확보</text>
+    </g>
+
+    <g transform="translate(16, 170)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="12" y="22" fill="#8b949e" font-size="12" font-weight="bold">전자서명 및 인증</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="14" font-weight="600">RSA-2048 → ECDSA / Ed25519</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">작은 키 크기와 빠른 검증 성능</text>
+    </g>
+
+    <g transform="translate(16, 264)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#30363d"/>
+      <text x="12" y="22" fill="#8b949e" font-size="12" font-weight="bold">대칭키 암호화</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="14" font-weight="600">3DES/RC4 퇴출 → AES-GCM</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">AES-128-GCM 중심의 AEAD 정착</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 340 276 L 372 276" stroke="#8b949e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Phase 2: Present -->
+  <g transform="translate(380, 96)" filter="url(#shadow)">
+    <rect width="300" height="360" rx="10" fill="#161b22" stroke="#1f6feb" stroke-width="2"/>
+    <rect x="14" y="14" width="272" height="44" rx="6" fill="url(#grad-present)"/>
+    <text x="150" y="42" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">현재 (하이브리드 표준 · 적용기)</text>
+
+    <g transform="translate(16, 76)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#1f6feb"/>
+      <text x="12" y="22" fill="#58a6ff" font-size="12" font-weight="bold">키 교환: 하이브리드 기본화</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="13.5" font-weight="600">TLS: X25519MLKEM768 (RFC 10024)</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">SSH: mlkem768x25519-sha256 (10.0+)</text>
+    </g>
+
+    <g transform="translate(16, 170)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#d29922"/>
+      <text x="12" y="22" fill="#e3b341" font-size="12" font-weight="bold">전자서명: 표준 확정 · 시험 도입</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="13.5" font-weight="600">ML-DSA (FIPS 204) · SLH-DSA (205)</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">실제 인증서·SSH 키는 고전 암호 혼용</text>
+    </g>
+
+    <g transform="translate(16, 264)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#238636"/>
+      <text x="12" y="22" fill="#3fb950" font-size="12" font-weight="bold">대칭키: 256-bit 상향 권고</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="13.5" font-weight="600">AES-256-GCM / ChaCha20-Poly1305</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">고보안 환경에서 AES-128 배제 시작</text>
+    </g>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 685 276 L 717 276" stroke="#8b949e" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Phase 3: Future -->
+  <g transform="translate(725, 96)" filter="url(#shadow)">
+    <rect width="300" height="360" rx="10" fill="#161b22" stroke="#8957e5" stroke-width="2"/>
+    <rect x="14" y="14" width="272" height="44" rx="6" fill="url(#grad-future)"/>
+    <text x="150" y="42" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">미래 (2030~2035 완전 전환기)</text>
+
+    <g transform="translate(16, 76)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#8957e5"/>
+      <text x="12" y="22" fill="#d2a8ff" font-size="12" font-weight="bold">키 교환: 순수 PQC / 다각화</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="13.5" font-weight="600">ML-KEM-1024 · 대안 KEM(HQC)</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">고전 단독 키 교환 전면 퇴출</text>
+    </g>
+
+    <g transform="translate(16, 170)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#8957e5"/>
+      <text x="12" y="22" fill="#d2a8ff" font-size="12" font-weight="bold">전자서명: PKI · SSH 전면 교체</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="13.5" font-weight="600">ML-DSA-87 · FN-DSA (FIPS 206)</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">RSA/ECDSA/Ed25519 전면 금지</text>
+    </g>
+
+    <g transform="translate(16, 264)">
+      <rect width="268" height="80" rx="6" fill="#21262d" stroke="#238636"/>
+      <text x="12" y="22" fill="#3fb950" font-size="12" font-weight="bold">대칭키: 256-bit 영구 표준</text>
+      <text x="12" y="44" fill="#f0f6fc" font-size="13.5" font-weight="600">AES-256 · SHA-384 / SHA-512</text>
+      <text x="12" y="66" fill="#c9d1d9" font-size="12">별도 교체 없이 양자내성 유지</text>
+    </g>
+  </g>
+
+  <!-- Bottom Timeline Strip (NIST IR 8547 & CNSA 2.0) -->
+  <g transform="translate(35, 476)">
+    <rect width="990" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <text x="495" y="26" fill="#f0f6fc" font-size="14" font-weight="bold" text-anchor="middle">NIST IR 8547 주요 마일스톤</text>
+    <text x="495" y="48" fill="#c9d1d9" font-size="13" text-anchor="middle">2024.08 FIPS 203/204/205 확정   ▶   2030년 기존 공개키 중단 권고(Deprecated)   ▶   2035년 전면 금지(Disallowed, 하이브리드는 허용)</text>
+  </g>
+</svg>
